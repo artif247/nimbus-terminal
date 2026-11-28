@@ -1,0 +1,33 @@
+{
+  "bind_host": "127.0.0.1",
+  "port": 8765,
+  "api_token": "",
+
+  "mt5_terminal_path": "",
+  "magic": 20261118,
+  "slippage_points": 20,
+
+  "symbol_map": {
+    "XAUUSD": "XAUUSD.ai"
+  },
+
+  "watchlist": ["XAUUSD", "EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD", "BTCUSD", "NAS100", "US30"],
+
+  "risk": {
+    "default_risk_percent": 0.5,
+    "max_risk_percent": 1.0,
+    "max_lot": 5.0,
+    "max_open_positions": 3,
+    "max_positions_per_symbol": 1,
+    "max_trades_per_day": 6,
+    "daily_loss_lock": true,
+    "max_daily_loss_percent": 4.0,
+    "daily_reset_hour": 0,
+    "min_rr": 1.5,
+    "target_rr": 2.0,
+    "min_confidence": 60,
+    "require_sl": true,
+    "allow_real_trading": false,
+    "kill_switch": false
+  }
+}
